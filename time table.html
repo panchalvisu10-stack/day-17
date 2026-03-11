@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>College Timetable</title>
+  <style>
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      text-align: center;
+    }
+    th, td {
+      border: 3px solid black;
+      padding: 10px;
+    }
+    th {
+      background-color: #6a6e76;
+    }
+    .vertical-text {
+      writing-mode: vertical-rl;
+      transform: rotate(180deg);
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+  <h2 style="text-align:center;">TIME TABLE</h2>
+  <table>
+    <tr>
+      <th>Day/Period</th>
+      <th>I<br>9:30-10:20</th>
+      <th>II<br>10:20-11:10</th>
+      <th>III<br>11:10-12:00</th>
+      <th>12:00-12:40</th>
+      <th>IV<br>12:40-1:30</th>
+      <th>V<br>1:30-2:20</th>
+      <th>VI<br>2:20-3:10</th>
+      <th>VII<br>3:10-4:00</th>
+    </tr>
+    <tr>
+      <td>Monday</td>
+      <td>English</td>
+      <td>Maths</td>
+      <td>Chemistry</td>
+      <td rowspan="6" class="vertical-text">LUNCH</td>
+      <td colspan="3">LAB</td>
+      <td>Physics</td>
+    </tr>
+    <tr>
+      <td>Tuesday</td>
+      <td colspan="3">LAB</td>
+      <td>English</td>
+      <td>Chemistry</td>
+      <td>Maths</td>
+      <td>SPORTS</td>
+    </tr>
+    <tr>
+      <td>Wednesday</td>
+      <td>Maths</td>
+      <td>Physics</td>
+      <td>English</td>
+      <td>Chemistry</td>
+      <td colspan="3">Library</td>
+    </tr>
+    <tr>
+      <td>Thursday</td>
+      <td>Physics</td>
+      <td>English</td>
+      <td>Chemistry</td>
+      <td colspan="3">Lab</td>
+      <td>Maths</td>
+    </tr>
+    <tr>
+      <td>Friday</td>
+      <td colspan="3">LAB</td>
+      <td>Maths</td>
+      <td>Chemistry</td>
+      <td>English</td>
+      <td>Physics</td>
+    </tr>
+    <tr>
+      <td>Saturday</td>
+      <td>English</td>
+      <td>Chemistry</td>
+      <td>Maths</td>
+      <td colspan="3">Seminar</td>
+      <td>SPORTS</td>
+    </tr>
+  </table>
+</body>
+</html>
